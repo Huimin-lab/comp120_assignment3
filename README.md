@@ -43,9 +43,8 @@ Install Python 3 with Tkinter. Open the project folder in VS Code and run `pytho
 Run `python -m unittest -v test_game` in a graphical desktop environment. Six automated tests passed during draft development: start/restart, movement boundaries, coin scoring and winning, collision and losing, obstacle bounce, and abstract class enforcement. The group must also manually test keyboard controls and visual appearance on its own computer before submission.
 
 ## Group contributions
-Complete this section with actual work performed by each member. Do not claim work that was not performed.
 - Huimin: Worked on the game interface, game loop, and GitHub repository management.
 - Yeyufan:Worked on player movement, scoring, and the lives system.
 
 
-Classroom reference: Catch the Falling Object, Dr. Ayesha Manzer. This draft uses the same Tkinter concepts with a different game design. Review and adapt the draft as a group before submission.
+Classroom reference: Catch the Falling Object, Dr. Ayesha Manzer. This draft uses the same Tkinter concepts with a different game design.
