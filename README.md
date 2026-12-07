@@ -3,7 +3,7 @@
 COMP120 Assignment 3
 
 ## Group members and repository
-- [Huimin He, Yufan Ye, ]
+- [Huimin He, Yufan Ye, Nathan.cruzmontejo]
 - GitHub URL: https://github.com/Huimin-lab/comp120_assignment3
 
 ## Game description and objective
@@ -44,8 +44,8 @@ Run `python -m unittest -v test_game` in a graphical desktop environment. Six au
 
 ## Group contributions
 Complete this section with actual work performed by each member. Do not claim work that was not performed.
-- [Member name]: [Actual code contribution and testing]
-- [Member name]: [Actual code contribution and testing]
-- [Add other members as needed]
+- Huimin: Worked on the game interface, game loop, and GitHub repository management.
+- Yeyufan:Worked on player movement, scoring, and the lives system.
+
 
 Classroom reference: Catch the Falling Object, Dr. Ayesha Manzer. This draft uses the same Tkinter concepts with a different game design. Review and adapt the draft as a group before submission.
