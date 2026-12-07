@@ -3,8 +3,8 @@
 COMP120 Assignment 3
 
 ## Group members and repository
-- [Enter all group members' names]
-- GitHub URL: [Enter public repository URL]
+- [Huimin He, Yufan Ye, ]
+- GitHub URL: https://github.com/Huimin-lab/comp120_assignment3
 
 ## Game description and objective
 Treasure Hunt is a graphical game where the player collects gold coins and avoids moving red obstacles. The goal is to collect 10 coins before losing all three lives.
